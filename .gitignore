@@ -10,8 +10,6 @@ pnpm-debug.log*
 # =========================
 # Environment variables
 # =========================
-.env
-.env.*
 !.env.example
 
 # =========================
@@ -54,7 +52,6 @@ Thumbs.db
 # =========================
 # Editor / IDE
 # =========================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -68,3 +65,7 @@ Thumbs.db
 # Supabase local
 # =========================
 .supabase/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
